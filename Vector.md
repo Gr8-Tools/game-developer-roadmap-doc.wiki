@@ -1,5 +1,7 @@
 # Vector
 
+> Total time: 20 hours
+
 Introduction:
 In the world of game development, vectors play a crucial role in determining object positions, movements, and interactions. Understanding vectors is essential for creating lifelike simulations, realistic physics, and smooth animations. In this article, we dive into the world of vectors and explore their various applications in Unity, one of the most popular game development engines.
 
@@ -34,7 +36,7 @@ Note: This article provides a basic overview of vectors in game development, so 
 
 ### Articles
 
-1. [Math is Fun - Vectors](https://www.mathsisfun.com/algebra/vectors.html). Reading time: 10 minutes.
+1. [Math is Fun - Vectors](https://www.mathsisfun.com/algebra/vectors.html). 30 minutes.
 
 2. [Unity Vector3 API Documentation](https://docs.unity3d.com/ScriptReference/Vector3.html): The Vector3 API documentation from Unity provides detailed information about the Unity's built-in Vector3 class and its methods. Reading time: Variable, depending on the specific methods explored.
 
