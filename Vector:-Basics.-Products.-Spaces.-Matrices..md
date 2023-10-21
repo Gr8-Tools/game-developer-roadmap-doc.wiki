@@ -71,5 +71,5 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 > 15 minutes.
 
 5. "Space transformations": Write a program that represent vector from one space to another. The program should take two normal-vectors that set up spaces ("source" and "target") and one more vector in "source" space. Program should output this vector with coordinates of "target" space.
-> Use matrixes.
+> Use matrices.
 > 1 hour. 
