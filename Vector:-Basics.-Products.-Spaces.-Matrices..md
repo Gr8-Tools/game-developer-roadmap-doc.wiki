@@ -50,7 +50,8 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 
 ### Videos
 
-1. [Vector & Dot Products](https://youtu.be/MOYiVLEnhrw?feature=shared): Introduction to vectors world. Here explained basics of vector operations. 
+1. [Vector & Dot Products](https://youtu.be/MOYiVLEnhrw?feature=shared): Introduction to vectors world. Here explained basics of vector operations, including Dot products.
+2. [Spaces & Cross products](https://youtu.be/XiwEyopOMqg?feature=shared): Continuation of the video above. 
 
 ### Tasks
 
