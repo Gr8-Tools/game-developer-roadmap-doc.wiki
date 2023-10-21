@@ -1,5 +1,4 @@
-
-> Total time: 20 hours
+> Total time: 16 hours
 
 ## Vector: Introduction
 
@@ -50,15 +49,27 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 
 ### Videos
 
-1. [Vector & Dot Products](https://youtu.be/MOYiVLEnhrw?feature=shared): Introduction to vectors world. Here explained basics of vector operations, including Dot products.
-2. [Spaces & Cross products](https://youtu.be/XiwEyopOMqg?feature=shared): Continuation of the video above. 
+1. [Vector & Dot Products](https://youtu.be/MOYiVLEnhrw?feature=shared): Introduction to vectors world. Here explained basics of vector operations, including Dot products. 
+> 7.5 hours
+2. [Spaces & Cross products](https://youtu.be/XiwEyopOMqg?feature=shared): Continuation of the video above. Here we are diving deeper in vector operations (Cross Products), gettings acquainted with vector spaces and matrix representation of vector and it's operations. 
+> 6 hours
 
 ### Tasks
 
+> This mini-programs are desined to checkout you knowledge of vector operations and Unity-API. Try use not only Unity-API methods (like, `Vector.Length` or `Vector.normalize`), but also try to write you own realisation of these methods.
+
 1. "Vector Operations": Write a program that performs vector addition, subtraction, and scalar multiplication. The program should take two vectors as input and output the result of each operation.
+> 30 minutes
 
 2. "Vector Normalization": Write a program that takes a vector as input and normalizes it to have a magnitude of 1. The program should output the normalized vector.
+> 15 minutes.
 
 3. "Vector Dot Product": Write a program that calculates the dot product of two vectors. The program should take two vectors as input and output the dot product result.
+> 15 minutes.
 
-4. "Vector rotation": Write a program that rotate vector. The program should take the vector and rotation (Quaternion) and output the result vector.
+4. "Vector Cross Product": Write a program that calculates the cross product of two vectors. The program should take two vectors as input and output the cross product result.
+> 15 minutes.
+
+5. "Space transformations": Write a program that represent vector from one space to another. The program should take two normal-vectors that set up spaces ("source" and "target") and one more vector in "source" space. Program should output this vector with coordinates of "target" space.
+> Use matrixes.
+> 1 hour. 
