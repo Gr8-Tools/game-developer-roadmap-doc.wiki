@@ -6,4 +6,4 @@
 
 ## Game Mathematics
 
-### 1. [Vector](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Vector)
+### 1. [Vector: Basics. Products. Spaces. Matrices.](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Vector:-Basics.-Products.-Spaces.-Matrices.)
