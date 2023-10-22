@@ -52,11 +52,27 @@ Trigonometry is a versatile mathematical tool that empowers game developers in n
 
 ### Articles 
 
-1. [Trigonometry cheat-sheet](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f)
+1. [Trigonometry cheat-sheet](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f) - cheat-sheet with basic trigonometry task.
 
 ### Video 
 
-1. [Trigonometry](https://youtu.be/1NLekEd770w?feature=shared)
+1. [Trigonometry](https://youtu.be/1NLekEd770w?feature=shared) - full trigonometry guide.
 > 7 hours
 
 ### Tasks
+
+> All inputs and outputs of tasks should be visualised. You can use Gizmos or LineRenderer (or any other tool) for this purpose.
+
+1. Calculate the angle between two vectors: Write a program that takes as input two vectors in 3D space (specified by their x, y, and z components) and calculates the angle between them. The program should output the angle in degrees.
+> 30 minutes
+
+2. Rotate a game object around a point: Create a program that rotates a game object (specified by its position in 2D space) around a given point (specified by its coordinates). The program should take as input the initial position of the object, the point of rotation, and the angle of rotation. The output should be the new position of the object after the rotation.
+> 20 minutes
+
+3. Reflect an object off a surface: Create a program that reflects a game object off a surface. The program should take as input the initial position and velocity of the object, the normal vector of the surface, and the coefficient of restitution. The output should be the new velocity of the object after the reflection.
+> 1.5 hour
+
+4. Calculate the trajectory of a projectile: Design a program that calculates the trajectory of a projectile launched in a 2D space. The program should take as input the initial position and velocity of the projectile, the angle of launch, and the gravitational force. The output should be the positions of the projectile at regular intervals of time.
+> Use LineRenderer to visualise result.
+>
+> 2 hour
