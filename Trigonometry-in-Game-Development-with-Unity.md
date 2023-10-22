@@ -1,3 +1,5 @@
+> Total time: 11.5 hours
+
 Trigonometry plays a crucial role in game development, especially when working with Unity game engine. It enables developers to create realistic movement, positioning, and animation within a game world. In this article, we will explore key concepts of trigonometry that are frequently used in game development with Unity.
 
 ### 1. Angles
