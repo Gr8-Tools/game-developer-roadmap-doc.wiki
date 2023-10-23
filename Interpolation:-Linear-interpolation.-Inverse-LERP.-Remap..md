@@ -16,6 +16,8 @@ In conclusion, interpolation is a fundamental technique in game development for 
 
 ### Articles
 
+> [Cheat-sheet](https://thatfrenchgamedev.com/1026/game-programmers-handy-maths-formulas/)
+
 1. [Linear Interpolation](https://www.cuemath.com/linear-interpolation-formula/) - This article describes tasks that can be resolved with this technique, provides examples and explanations.
 
 > 15 minutes
