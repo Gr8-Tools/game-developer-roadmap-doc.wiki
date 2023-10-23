@@ -33,3 +33,5 @@ Interpolation techniques, such as linear interpolation, inverse LERP, remap, and
 
 1. [Linear Interpolations: Lerp, InvLerp, Remap](https://www.youtube.com/watch?v=-Ii3MrJFBkQ&list=PLImQaTpSAdsD88wprTConznD1OY1EfK_V): (from 01:33:18 - to 02:33:48)
 
+> 2 houts
+
