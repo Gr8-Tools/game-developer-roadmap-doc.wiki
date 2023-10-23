@@ -31,9 +31,13 @@ Interpolation techniques, such as linear interpolation, inverse LERP, remap, and
 
 ### Videos
 
-1. [Linear Interpolations: Lerp, InvLerp, Remap](https://www.youtube.com/watch?v=-Ii3MrJFBkQ&list=PLImQaTpSAdsD88wprTConznD1OY1EfK_V): (from 01:33:18 - to 02:33:48)
+1. [Linear Interpolations: Lerp, InvLerp, Remap](https://www.youtube.com/watch?v=-Ii3MrJFBkQ&list=PLImQaTpSAdsD88wprTConznD1OY1EfK_V): (from 01:33:18 - to 02:33:48): Explain basic concepts of interpolations. mostly **linear** interpolation and how it can be used.
 
 > 2 hours
+
+2. [Lerping Fundamentals](https://www.youtube.com/watch?v=IymDGkzwJts): Explain the difference between `Lerp` and `Slerp` for Quaternions.
+
+> 20 minutes
 
 ### Tasks
 
