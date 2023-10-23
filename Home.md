@@ -6,5 +6,9 @@
 
 ## Game Mathematics
 
+> Cheat-sheets
+> 1. [Vector and Linear operations](https://thatfrenchgamedev.com/1026/game-programmers-handy-maths-formulas/)
+> 2. [Trigonometry](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f)
+
 ### 1. [Vector: Basics. Products. Spaces. Matrices.](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Vector:-Basics.-Products.-Spaces.-Matrices.)
 ### 2. [Trigonometry in Game Development](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Trigonometry-in-Game-Development)
