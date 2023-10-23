@@ -26,3 +26,12 @@ Rotation is a fundamental concept in game development, allowing objects in a vir
    - Slightly more computationally expensive compared to Euler angles.
 
 In conclusion, both Euler angles and Quaternions have their strengths and weaknesses when it comes to representing rotations in game development. While Euler angles are intuitive and easy to work with in simple scenarios, they are prone to gimbal lock and are less suitable for complex rotations. On the other hand, quaternions provide a robust solution for avoiding gimbal lock and interpolating between rotations, but they can be more difficult to understand and compute. The choice between Euler angles and quaternions depends on the specific requirements of the game and the desired trade-offs between simplicity and precision.
+
+## Additional Materials:
+
+### Video
+
+1. [Euler vs Quaternions](https://www.youtube.com/watch?v=sJcVJEOwLUs): Explain the difference between Euler and Quaternion
+> 20 minutes
+
+2. [Euler vs Quaternions: Direction vs Rotation](https://www.youtube.com/watch?v=1yoFjjJRnLY): One more explanation the difference between Euler and Quaternion
