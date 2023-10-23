@@ -45,4 +45,4 @@ In conclusion, both Euler angles and Quaternions have their strengths and weakne
 1. Change navigation system in your competition-game from task [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started#unity-game-engine-get-started): let it rotate around with keys 'A' and 'D' to the left and right, and the only keys 'W' and 'S' will move the object. Set up camera at "first-person" mode.
 > Self task time: 1.5 hour
 >
-> Spend the same time to refactor your code with attempting to build your own code architecture with splitting responsibilities to different classes. Refactor time: 2 hours.
+> Spend some time to refactor your code: make attempts to build your own code architecture with splitting responsibilities to different classes. Refactor time: 2 hours.
