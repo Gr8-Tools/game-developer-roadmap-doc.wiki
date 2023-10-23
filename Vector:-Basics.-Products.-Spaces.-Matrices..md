@@ -1,4 +1,4 @@
-> Total time: 16 hours
+> Total time: 16.5 hours
 
 ## Vector: Introduction
 
@@ -53,6 +53,8 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 > 7.5 hours
 2. [Spaces & Cross products](https://youtu.be/XiwEyopOMqg?feature=shared): Continuation of the video above. Here we are diving deeper in vector operations (Cross Products), gettings acquainted with vector spaces and matrix representation of vector and it's operations. 
 > 6 hours
+3. [Linear transformations with Matrices](https://www.youtube.com/watch?v=kYB8IZa5AuE&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab&index=3): Explanation of mapping vectors in different spaces with help of Matrices.
+> 30 minutes
 
 ### Tasks
 
