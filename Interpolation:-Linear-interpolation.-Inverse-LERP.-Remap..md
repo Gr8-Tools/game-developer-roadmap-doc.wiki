@@ -10,7 +10,10 @@ Interpolation is a mathematical technique used in game development to estimate v
 
 3. Remap - Remap is a technique used to convert a value from one range to another. It is commonly used in game development for mapping input values (such as mouse position, controller input, or audio levels) from one range to another for more convenient or meaningful usage. Remap takes an input value, the input range (minimum and maximum), and the output range (minimum and maximum), and returns the remapped value. It can be expressed as `remap(value, inputMin, inputMax, outputMin, outputMax) = (value - inputMin) * (outputMax - outputMin) / (inputMax - inputMin) + outputMin`.
 
-In conclusion, interpolation is a fundamental technique in game development for creating smooth transitions and animations. Linear interpolation, inverse lerp, and remap are important concepts that allow developers to manipulate and calculate values between known points and ranges. Understanding and implementing these techniques can greatly enhance the visual and interactive experience in games.
+4. Spherical Linear Interpolation (SLERP) - is a type of interpolation commonly used for rotations in 3D space. Unlike linear interpolation, which moves along a straight line, slerp ensures a smooth rotation path by moving along the shortest arc on the surface of a sphere. This is particularly useful when interpolating between two orientations, as it maintains a constant angular velocity and avoids undesirable artifacts like gimbal lock.
+    - Quaternion Slerp is a commonly used implementation of SLERP in game development. It takes two quaternions as input and returns a new quaternion representing the intermediate rotation between them.
+
+Interpolation techniques, such as linear interpolation, inverse LERP, remap, and SLERP, provide powerful tools for creating smooth animations, transitions, and realistic movements in game development. By understanding these concepts and using them effectively, developers can enhance the visual and interactive experience of their games.
 
 ## Additional Materials
 
