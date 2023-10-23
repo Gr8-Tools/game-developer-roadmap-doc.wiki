@@ -35,3 +35,5 @@ In conclusion, both Euler angles and Quaternions have their strengths and weakne
 > 20 minutes
 
 2. [Euler vs Quaternions: Direction vs Rotation](https://www.youtube.com/watch?v=1yoFjjJRnLY): One more explanation the difference between Euler and Quaternion
+
+> 20 minutes
