@@ -54,7 +54,7 @@ Trigonometry is a versatile mathematical tool that empowers game developers in n
 
 ### Articles 
 
-> 1. [Trigonometry cheat-sheet](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f)
+> 1. [Cheat-sheet](https://gist.github.com/xem/99930986c5333125a13b0ea50600391f)
 
 ### Video 
 
