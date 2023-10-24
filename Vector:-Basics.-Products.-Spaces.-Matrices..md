@@ -60,7 +60,7 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 
 #### Math Lib
 
-> The following tasks should be realised in new project "Math Lib". Write functions that resolve the tasks issues in one class and demonstrate the functionality in any way on "Scene"- or "Editor"-windows. We will use this project to create our own implementations of this functions.
+> The following tasks should be realised in new project "Math Lib". Write functions that resolve the tasks issues in one class and demonstrate the functionality in any way on "Scene"- or "Editor"-windows. We will use this project to create our own implementations of this Maths functions.
 
 1. "Vector Operations": Write a program that performs vector addition, subtraction, and scalar multiplication. The program should take two vectors as input and output the result of each operation.
 > 30 minutes
