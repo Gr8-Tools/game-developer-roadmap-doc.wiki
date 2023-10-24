@@ -63,13 +63,17 @@ Trigonometry is a versatile mathematical tool that empowers game developers in n
 
 ### Tasks
 
+#### Math Lib
+
+> The following tasks should be realised in special project "Math Lib". Write functions that resolve the tasks issues in one class and demonstrate the functionality in any way on "Scene"- or "Editor"-windows.
+>
 > All inputs and outputs of tasks should be visualised. You can use Gizmos or LineRenderer (or any other tool) for this purpose.
 
 1. Calculate the angle between two vectors: Write a program that takes as input two vectors in 3D space (specified by their x, y, and z components) and calculates the angle between them. The program should output the angle in degrees.
 > 30 minutes
 
 2. Rotate a game object around a point: Create a program that rotates a game object (specified by its position in 2D space) around a given point (specified by its coordinates). The program should take as input the initial position of the object, the point of rotation, and the angle of rotation. The output should be the new position of the object after the rotation.
-> 20 minutes
+> 30 minutes
 
 3. Reflect an object off a surface: Create a program that reflects a game object off a surface. The program should take as input the initial position and velocity of the object, the normal vector of the surface, and the coefficient of restitution. The output should be the new velocity of the object after the reflection.
 > 1.5 hour
