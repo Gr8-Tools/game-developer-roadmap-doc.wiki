@@ -42,6 +42,10 @@ In conclusion, both Euler angles and Quaternions have their strengths and weakne
 
 ### Tasks
 
+#### Cube-game
+
+> The following tasks extend current game experience in our "Cube"-competitor game (where we trying achieve as more goals as we can)
+
 1. Change navigation system in your competition-game from task [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started#unity-game-engine-get-started): let it rotate around with keys 'A' and 'D' to the left and right, and the only keys 'W' and 'S' will move the object. Set up camera at "first-person" mode.
 > Self task time: 1.5 hour
 >
