@@ -1,4 +1,4 @@
-> 7 hours
+> 8 hours 40 minutes.
 
 Interpolation is a mathematical technique used in game development to estimate values between two known points, based on the assumption that the data between those points is smooth and continuous. It is commonly used to create smooth transitions and animations, as well as to calculate values based on limited input data. One of the most commonly used interpolation methods is linear interpolation, also known as lerp. In addition to linear interpolation, inverse lerp and remap are also important concepts used in game development.
 
@@ -67,4 +67,6 @@ Interpolation techniques, such as linear interpolation, inverse LERP, remap, and
 
 > Use Unity-functions mostly.
 >
-> 2 hours
+> Self task time: 2 hours.
+>
+> Spend some time to refactor your code: make attempts to build your own code architecture with splitting responsibilities to different classes. Refactor time: 2 hours.
