@@ -58,7 +58,9 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 
 ### Tasks
 
-> This mini-programs are desined to checkout you knowledge of vector operations and Unity-API. Try use not only Unity-API methods (like, `Vector.Length` or `Vector.normalize`), but also try to write you own realisation of these methods.
+#### Math Lib
+
+> The following tasks should be realised in new project "Math Lib". Write functions that resolve the tasks issues in one class and demonstrate the functionality in any way on "Scene"- or "Editor"-windows. We will use this project to create our own implementations of this functions.
 
 1. "Vector Operations": Write a program that performs vector addition, subtraction, and scalar multiplication. The program should take two vectors as input and output the result of each operation.
 > 30 minutes
@@ -74,4 +76,5 @@ In conclusion, understanding the basics of vectors is crucial for game developer
 
 5. "Space transformations": Write a program that represent vector from one space to another. The program should take two normal-vectors that set up spaces ("source" and "target") and one more vector in "source" space. Program should output this vector with coordinates of "target" space.
 > Use matrices.
+>
 > 1 hour. 
