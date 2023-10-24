@@ -79,6 +79,4 @@ Trigonometry is a versatile mathematical tool that empowers game developers in n
 > 1.5 hour
 
 4. Calculate the trajectory of a projectile: Design a program that calculates the trajectory of a projectile launched in a 2D space. The program should take as input the initial position and velocity of the projectile, the angle of launch, and the gravitational force. The output should be the positions of the projectile at regular intervals of time.
-> Use LineRenderer to visualise result.
->
 > 2 hour
