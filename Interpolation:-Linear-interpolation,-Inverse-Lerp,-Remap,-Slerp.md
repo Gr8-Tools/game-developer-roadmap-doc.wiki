@@ -1,4 +1,4 @@
-> 
+> 7 hours
 
 Interpolation is a mathematical technique used in game development to estimate values between two known points, based on the assumption that the data between those points is smooth and continuous. It is commonly used to create smooth transitions and animations, as well as to calculate values based on limited input data. One of the most commonly used interpolation methods is linear interpolation, also known as lerp. In addition to linear interpolation, inverse lerp and remap are also important concepts used in game development.
 
@@ -41,3 +41,30 @@ Interpolation techniques, such as linear interpolation, inverse LERP, remap, and
 
 ### Tasks
 
+#### Math Lib
+
+> The following tasks should be realised in special project "Math Lib". Write functions that resolve the tasks issues in one class and demonstrate the functionality in any way on "Scene"- or "Editor"-windows.
+
+1. Linear Interpolation: Given two points A and B, write a program that takes a value t (between 0 and 1) as input and performs linear interpolation between A and B. The program should calculate the interpolated point and output it.
+> 20 minutes
+
+2. Inverse Lerp: Given three points A, B, and P, write a program that takes P as input and performs inverse lerp. The program should calculate the t value (between 0 and 1) that represents the position of P between A and B, and output it.
+> 20 minutes
+
+3. Remap: Given a value x and two ranges (A1 to A2 and B1 to B2), write a program that remaps x from the range A1 to A2 to the range B1 to B2. The program should calculate the remapped value and output it.
+> 30 minutes
+
+4. Slerp (Spherical Linear Interpolation): Given two unit quaternions Q1 and Q2, write a program that takes a value t (between 0 and 1) as input and performs spherical linear interpolation between Q1 and Q2. The program should calculate the interpolated quaternion and output it.
+> 40 minutes
+
+5. Visualise each program above: write
+
+#### Cube-game
+
+> The following tasks extend current game experience in our "Cube"-competitor game (where we trying achieve as more goals as we can)
+
+1. Imitation of the game “hot - cold”: depending on the angle between the direction of the “character” (cube) and the target and the distance to the target, we will change the color of the material of this character (or any other parameter). The maximum and minimum values of the direction angle are 180 and 0 degrees, respectively. The maximum distance to the target is the length of the diagonal of the site. When changing the direction or distance to the target, you need to linearly change the color (or any other parameter) of the character's material.
+
+> Use Unity-functions mostly.
+>
+> 2 hours
