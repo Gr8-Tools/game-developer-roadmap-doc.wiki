@@ -28,6 +28,10 @@ Understanding these subtopics and definitions will provide you with a solid foun
 
 ## Additional materials
 
+### Articles
+
+> 1. [External Git resources](https://habr.com/ru/companies/yandex_praktikum/articles/768492/) - external resources to study Git. Not obvious. For self deep study.
+
 ### Video
 
 1. [Git and GitHub Tutorial for Beginners](https://www.youtube.com/watch?v=tRZGeaHPoaw)
