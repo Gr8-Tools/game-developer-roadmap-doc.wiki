@@ -4,17 +4,14 @@
 >
 > ### 1. [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started)
 
-
 > ## Git (pre-study)
 > 
-> ### 1. Git begginner tutorial
-
+> ### 1. [Git beginner tutorial](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Git:-Beginner-Guide-%E2%80%90-Main-Commands-and-Principles)
 
 > ## Code design (pre-study)
 > 
 > ### 1. OOP
 > ### 2. SOLID
-
 
 ## Game Mathematics
 
