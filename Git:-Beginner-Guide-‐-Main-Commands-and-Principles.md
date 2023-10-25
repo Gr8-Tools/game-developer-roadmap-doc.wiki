@@ -43,7 +43,7 @@ Understanding these subtopics and definitions will provide you with a solid foun
 
 1. The `main`-branch serves as the production branch from which we build the product. The `main` branch should remain clean and tidy, which is why directly merging changes into it is prohibited.
 2. When implementing new functionality or fixing bugs in the existing code, a new branch should be created from the main branch with a name reflecting the nature of the changes. It is recommended to prefix the branch name with `bug\` for bug fixes or `feature\` for new features.
-    1. 
+    - Use [snake_case](https://en.wikipedia.org/wiki/Snake_case) template for branches names, that contains from multiple words.
 3. Once the work on a specific change is completed, a pull request should be created to merge the branch into the main branch. I recommend you follow this flow working on a self project too. 
 4. The `stage` branch acts as a testing platform for all changes. Here, we test how all the changes work together in the build. The `stage` branch is also considered to be a trash branch, so actions leading to the stage branch merging into the main branch are **PROHIBITED**, namely:
    - Merging stage into `main` (for those with sufficient permissions)
