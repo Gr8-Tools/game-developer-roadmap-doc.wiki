@@ -1,4 +1,4 @@
-> Total time: 3.5 hours
+> Total time: 3 hours
 
 Git is a widely used version control system that allows developers to track and manage changes in their codebase. Understanding the main commands and principles of Git is essential for any game developer to collaborate efficiently and effectively. In this article, we will explore the key subtopics and definitions related to Git.
 
@@ -37,7 +37,34 @@ Understanding these subtopics and definitions will provide you with a solid foun
 ### Sources
 
 1. [Tortoise Git](https://tortoisegit.org/) - The best git client in my humble opinion.
+2. [GitHub Desktop](https://desktop.github.com/) - Great for beginners but is not so powerful as previous client.
+
+### Best practices
+
+1. The `main`-branch serves as the production branch from which we build the product. The `main` branch should remain clean and tidy, which is why directly merging changes into it is prohibited.
+2. When implementing new functionality or fixing bugs in the existing code, a new branch should be created from the main branch with a name reflecting the nature of the changes. It is recommended to prefix the branch name with `bug\` for bug fixes or `feature\` for new features.
+    1. 
+3. Once the work on a specific change is completed, a pull request should be created to merge the branch into the main branch. I recommend you follow this flow working on a self project too. 
+4. The `stage` branch acts as a testing platform for all changes. Here, we test how all the changes work together in the build. The `stage` branch is also considered to be a trash branch, so actions leading to the stage branch merging into the main branch are **PROHIBITED**, namely:
+   - Merging stage into `main` (for those with sufficient permissions)
+   - Merging stage into personal working branches (as it is assumed that the working branch will eventually be merged into the main branch)
+5. In case bugs are discovered during testing in the stage branch, the following steps should be taken:
+   - Make the corresponding changes in your personal working branch (in cases where errors are related to other people's changes, inform the owners of those changes).
+   - Merge your working branch again into the stage branch.
+Since the pull request is still open, changes from the working branch will be automatically pulled into the request.
+6. After successfully testing all the changes in the stage branch, the code Assigner can presses the big green merge button.
+By the time the merge button is pressed, there should be no conflicts. If conflicts arise, the following steps should be taken:
+   - The performer takes their working branch and merges the master branch into it.
+   - Resolve all conflicts, choosing the changes from the master branch as they are considered tested and baseline.
+   - Double-check all the changes (step 5).
+
+> `stage` branch is useful in projects, developed by teams at least 3-5 peoples. If you work on your own project it can be useful but it takes some your resources to validate the state of this branch. If you work on your own project it's enough to adhere to the remaining rules in order to correctly conduct the project.
+
+The various merging options on the scenes should be examined in practice to determine if any significant measures need to be taken.
 
 ### Tasks
 
-1. Install git client and set up 
+1. Install git client (any you want). For each of your existing project (related to this study program) create own repository. Upload existing  projects with client you've chosen. For each new project create new repository.
+2. For each task create new branch following the flow above. 
+    - Mostly your branches should be named with a template `feature\$lesson_shortname`
+    - Every initial branch can be named `feature\initialize_project`
