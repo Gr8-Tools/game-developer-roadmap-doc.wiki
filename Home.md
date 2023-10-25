@@ -4,6 +4,15 @@
 >
 > ### 1. [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started)
 
+> ## Git (pre-study)
+> 
+> ### 1. Git begginner tutorial
+
+> ## Code design (pre-study)
+> 
+> ### 1. OOP
+> ### 2. SOLID
+
 ## Game Mathematics
 
 > Cheat-sheets
@@ -16,3 +25,7 @@
 ### 3. [Rotation: Eulers and Quaternions](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Rotation:-Eulers-and-Quaternions.)
 ### 4. [Interpolation: Linear interpolation, Inverse Lerp, Remap, Slerp](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Interpolation:-Linear-interpolation,-Inverse-Lerp,-Remap,-Slerp)
 ### 5. [Polar and Spherical coordinate systems](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Polar-and-Spherical-coordinate-systems)
+### 6. Curve
+### 7. Matrices
+
+## Game Physics
