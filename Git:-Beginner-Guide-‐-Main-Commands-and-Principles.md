@@ -72,3 +72,5 @@ The various merging options on the scenes should be examined in practice to dete
 2. For each task create new branch following the flow above. 
     - Mostly your branches should be named with a template `feature\$lesson_shortname`
     - Every initial branch can be named `feature\initialize_project`
+
+> 1 hour
