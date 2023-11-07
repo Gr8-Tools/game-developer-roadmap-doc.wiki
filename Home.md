@@ -10,7 +10,7 @@
 
 > ## Code design (pre-study)
 > 
-> ### 1. OOP
+> ### 1. [OOP](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Object%E2%80%90Oriented-Programming)
 > ### 2. SOLID
 
 ## Game Mathematics
