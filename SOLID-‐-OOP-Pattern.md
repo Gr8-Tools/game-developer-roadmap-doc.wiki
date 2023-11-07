@@ -1,4 +1,4 @@
-# SOLID - OOP Pattern
+> Total time: 1 hour
 
 SOLID is an acronym that represents five key principles of object-oriented programming (OOP) that aim to make software designs more understandable, flexible, and maintainable. These principles were introduced by Robert C. Martin, also known as Uncle Bob. They are an essential part of writing clean, efficient, and scalable code.
 
@@ -21,3 +21,5 @@ Understanding and applying these SOLID principles in OOP helps developers create
 ### Video
 
 1. [SOLID principles in simple worlds](https://www.youtube.com/watch?v=TxZwqVTaCmA) - one more cool Russian video that can't be missed.
+
+> 45 minutes
