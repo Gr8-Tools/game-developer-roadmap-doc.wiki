@@ -18,5 +18,5 @@ By understanding and applying these key principles and subtopics of object-orien
 
 ### Video
 
-1. [OOP on simple principles](https://www.youtube.com/watch?v=-6DWwR_R4Xk) - cool Russian video that can be missed
+1. [OOP on simple principles](https://www.youtube.com/watch?v=-6DWwR_R4Xk) - cool Russian video that can't be missed
 > 40 minutes
