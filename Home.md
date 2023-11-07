@@ -11,7 +11,7 @@
 > ## Code design (pre-study)
 > 
 > ### 1. [OOP](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Object%E2%80%90Oriented-Programming)
-> ### 2. SOLID
+> ### 2. [SOLID](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/SOLID-%E2%80%90-OOP-Pattern)
 
 ## Game Mathematics
 
