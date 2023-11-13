@@ -75,7 +75,7 @@ Trigonometry is a versatile mathematical tool that empowers game developers in n
 2. Rotate a game object around a point: Create a program that rotates a game object (specified by its position in 2D space) around a given point (specified by its coordinates). The program should take as input the initial position of the object, the point of rotation, and the angle of rotation. The output should be the new position of the object after the rotation.
 > 30 minutes
 
-3. Reflect an object off a surface: Create a program that reflects a game object off a surface. The program should take as input the initial position and velocity of the object, the normal vector of the surface, and the coefficient of restitution. The output should be the new velocity of the object after the reflection.
+3. Reflect an object off a surface: Create a program that reflects a game object off a surface. The program should take as input the initial position of the object, the normal vector of the surface, and the coefficient of restitution. Imagine that velocity of object is directed to the center of coordinate system, that intercects the surface space. The output should be the new position of the object after the reflection accordingly the coefficient of restitution.
 > 1.5 hour
 
 4. Calculate the trajectory of a projectile: Design a program that calculates the trajectory of a projectile launched in a 2D space. The program should take as input the initial position and velocity of the projectile, the angle of launch, and the gravitational force. The output should be the positions of the projectile at regular intervals of time.
