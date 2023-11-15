@@ -1,17 +1,14 @@
 # Content:
 
-> ## Game Engine (pre-study)
->
-> ### 1. [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started)
+## Pre-Study
+> Cheat-sheets:
+> 1. [C# code convensions](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/C%23-Convensions-Cheat%E2%80%90Sheet)
 
-> ## Git (pre-study)
-> 
-> ### 1. [Git beginner tutorial](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Git:-Beginner-Guide-%E2%80%90-Main-Commands-and-Principles)
-
-> ## Code design (pre-study)
-> 
-> ### 1. [OOP](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Object%E2%80%90Oriented-Programming)
-> ### 2. [SOLID](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/SOLID-%E2%80%90-OOP-Pattern)
+### 1. [Code design: OOP](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Object%E2%80%90Oriented-Programming)
+### 2. [Code design: SOLID](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/SOLID-%E2%80%90-OOP-Pattern)
+### 3. [Git: Git beginner tutorial](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Git:-Beginner-Guide-
+%E2%80%90-Main-Commands-and-Principles)
+### 4. [Unity Game Engine: Get started](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Unity-engine:-Get-started)
 
 ## Game Mathematics
 
