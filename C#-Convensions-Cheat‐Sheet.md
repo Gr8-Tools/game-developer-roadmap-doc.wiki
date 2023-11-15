@@ -219,12 +219,27 @@ class Program {
 
 ***Why: Microsoft has a different standard, but developers have overwhelmingly preferred vertically aligned brackets.***
 
+#### 16. Use open braces on the same line and the close - on the new one.
+
+```csharp 
+
+public class Example {
+  public void Foo(int a) {
+    if (a < 0) {
+      // do smth
+    } else {
+      // do anything else
+    }
+  }  
+}
+
+```
+
 #### 17. Do use singular names for enums. Exception: bit field enums.
 
 ```csharp 
 // Correct
-public enum Color
-{
+public enum Color {
   Red,
   Green,
   Blue,
@@ -232,6 +247,7 @@ public enum Color
   Magenta,
   Cyan
 } 
+
 // Exception
 [Flags]
 public enum Dockings
@@ -250,16 +266,15 @@ public enum Dockings
 
 ```csharp 
 // Don't
-public enum Direction : long
-{
+public enum Direction : long {
   North = 1,
   East = 2,
   South = 3,
   West = 4
 } 
+
 // Correct
-public enum Direction
-{
+public enum Direction {
   North,
   East,
   South,
@@ -273,17 +288,16 @@ public enum Direction
 
 ```csharp     
 // Don't
-public enum CoinEnum
-{
+public enum CoinEnum {
   Penny,
   Nickel,
   Dime,
   Quarter,
   Dollar
 } 
+
 // Correct
-public enum Coin
-{
+public enum Coin {
   Penny,
   Nickel,
   Dime,
@@ -299,8 +313,7 @@ public enum Coin
 ```csharp 
 // Don't
 [Flags]
-public enum DockingsFlags
-{
+public enum DockingsFlags {
   None = 0,
   Top = 1,
   Right = 2, 
@@ -309,8 +322,7 @@ public enum DockingsFlags
 }
 // Correct
 [Flags]
-public enum Dockings
-{
+public enum Dockings {
   None = 0,
   Top = 1,
   Right = 2, 
@@ -325,9 +337,7 @@ public enum Dockings
 
 ```csharp 
 // Correct
-public class BarcodeReadEventArgs : System.EventArgs
-{
-}
+public class BarcodeReadEventArgs : System.EventArgs { }
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework and easy to read.***
@@ -344,8 +354,7 @@ public delegate void ReadBarcodeEventHandler(object sender, ReadBarcodeEventArgs
 
 ```csharp 
 // Avoid
-private void MyFunction(string name, string Name)
-{
+private void MyFunction(string name, string Name) {
   //...
 }
 ```
@@ -355,8 +364,7 @@ private void MyFunction(string name, string Name)
 #### 24. DO use two parameters named sender and e in event handlers. The sender parameter represents the object that raised the event. The sender parameter is typically of type object, even if it is possible to employ a more specific type.
 
 ```csharp
-public void ReadBarcodeEventHandler(object sender, ReadBarcodeEventArgs e)
-{
+public void ReadBarcodeEventHandler(object sender, ReadBarcodeEventArgs e) {
   //...
 }
 ```
@@ -367,8 +375,7 @@ public void ReadBarcodeEventHandler(object sender, ReadBarcodeEventArgs e)
 
 ```csharp 
 // Correct
-public class BarcodeReadException : System.Exception
-{
+public class BarcodeReadException : System.Exception {
 }
 ```
 
@@ -390,8 +397,7 @@ When calling a method, arguments are passed with the parameter name followed by 
 
 ```csharp
 // Method
-public void DoSomething(string foo, int bar) 
-{
+public void DoSomething(string foo, int bar) {
 ...
 }
 
@@ -402,6 +408,35 @@ DoSomething(foo: "someString", bar: 1);
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework and easy to read. In Named Arguments, we do not need to pass the parameters in order as defined on method definition, so we can pass the arguments in any order on method calling.***
+
+# Declaration order
+
+## Access-modificator order
+
+1. `Public`
+2. `Internal`
+3. `Protected`
+4. `Private Protected`
+5. `Private`
+
+## Member-type order
+
+1. `const`
+2. `static events`
+3. `static Properties`
+4. `static Fields/_fields`
+5. `static ctor's`
+5. `events`
+6. `Properties`
+7. `Fields/fields`
+8. `ctor's`
+9. `Methods`
+10. `static Methods`
+
+> Try escape use regions to split code. Mostly, if you use regions to clearify your code, it can be splitted to different classes accordingly to Single Resposibility Principle (SRP of SOLID). 
+> But if it does not seem reasonable try use regions splitting on repsonsibilities factor. The same rules are applied within each region. 
+
+***Why: generally accepted practice that prevents the need to hunt for variable declarations.***
 
 ## Official Reference
 
