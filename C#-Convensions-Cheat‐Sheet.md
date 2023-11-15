@@ -183,10 +183,9 @@ public interface IGroupable { }
 ```csharp 
 // Located in Task.cs
 public partial class Task { }
+
 // Located in Task.generated.cs
-public partial class Task
-{
-}
+public partial class Task { }
 ```
 
 ***Why: consistent with the Microsoft practices. Files are alphabetically sorted and partial classes remain adjacent.***
@@ -195,18 +194,14 @@ public partial class Task
 
 ```csharp 
 // Examples
-namespace Company.Technology.Feature.Subnamespace
-{
-}
-namespace Company.Product.Module.SubModule
-{
-}
-namespace Product.Module.Component
-{
-}
-namespace Product.Layer.Module.Group
-{
-}
+namespace Company.Technology.Feature.Subnamespace { }
+
+namespace Company.Product.Module.SubModule { }
+
+namespace Product.Module.Component { }
+
+namespace Product.Layer.Module.Group { }
+
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework. Maintains good organization of your code base.***
@@ -215,38 +210,14 @@ namespace Product.Layer.Module.Group
 
 ```csharp 
 // Correct
-class Program
-{
-  static void Main(string[] args)
-  {
+class Program {
+  static void Main(string[] args) {
     //...
   }
 }
 ```
 
 ***Why: Microsoft has a different standard, but developers have overwhelmingly preferred vertically aligned brackets.***
-
-#### 16. Do declare all member variables at the top of a class, with static variables at the very top.
-
-```csharp 
-// Correct
-public class Account
-{
-  public static string BankName;
-  public static decimal Reserves;      
-  public string Number { get; set; }
-  public DateTime DateOpened { get; set; }
-  public DateTime DateClosed { get; set; }
-  public decimal Balance { get; set; }     
-  // Constructor
-  public Account()
-  {
-    // ...
-  }
-}
-```
-
-***Why: generally accepted practice that prevents the need to hunt for variable declarations.***
 
 #### 17. Do use singular names for enums. Exception: bit field enums.
 
