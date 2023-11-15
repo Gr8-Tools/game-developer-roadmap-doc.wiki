@@ -79,10 +79,12 @@ var seattleCustomers = from customer in customers
 ```csharp    
 // Correct
 UserGroup userGroup;
-Assignment employeeAssignment;     
+Assignment employeeAssignment;
+
 // Avoid
 UserGroup usrGrp;
 Assignment empAssignment; 
+
 // Exceptions
 CustomerId customerId;
 XmlDocument xmlDocument;
@@ -91,7 +93,6 @@ UriPart uriPart;
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework and prevents inconsistent abbreviations.***
-
 
 #### 7. Do use PascalCasing or camelCasing (Depending on the identifier type) for abbreviations 3 characters or more (2 chars are both uppercase when PascalCasing is appropriate or inside the identifier).:
 
@@ -109,9 +110,11 @@ UIControl uiControl, nextUIControl;
 // Correct
 public DateTime clientAppointment;
 public TimeSpan timeLeft;    
+
 // Avoid
 public DateTime client_Appointment;
 public TimeSpan time_Left; 
+
 // Exception (Class field)
 private DateTime _registrationDate;
 ```
@@ -127,6 +130,7 @@ int lastIndex;
 bool isSaved;
 string commaSeparatedNames = String.Join(", ", names);
 int index = Int32.Parse(input);
+
 // Avoid
 String firstName;
 Int32 lastIndex;
@@ -142,6 +146,7 @@ int index = int.Parse(input);
 ```csharp 
 var stream = File.Create(path);
 var customers = new Dictionary();
+
 // Exceptions
 int index = 100;
 string timeSheet;
@@ -153,15 +158,11 @@ bool isCompleted;
 #### 11. Do use noun or noun phrases to name a class. 
 
 ```csharp 
-public class Employee
-{
-}
-public class BusinessLocation
-{
-}
-public class DocumentCollection
-{
-}
+public class Employee { }
+
+public class BusinessLocation { }
+
+public class DocumentCollection { }
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework and easy to remember.***
@@ -169,15 +170,10 @@ public class DocumentCollection
 #### 12. Do prefix interfaces with the letter I. Interface names are noun (phrases) or adjectives.
 
 ```csharp     
-public interface IShape
-{
-}
-public interface IShapeCollection
-{
-}
-public interface IGroupable
-{
-}
+public interface IShape { }
+
+public interface IShapeCollection { }
+public interface IGroupable { }
 ```
 
 ***Why: consistent with the Microsoft's .NET Framework.***
@@ -186,9 +182,7 @@ public interface IGroupable
 
 ```csharp 
 // Located in Task.cs
-public partial class Task
-{
-}
+public partial class Task { }
 // Located in Task.generated.cs
 public partial class Task
 {
