@@ -21,7 +21,7 @@
 ### 3. [Rotation: Eulers and Quaternions](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Rotation:-Eulers-and-Quaternions.)
 ### 4. [Interpolation: Linear interpolation, Inverse Lerp, Remap, Slerp](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Interpolation:-Linear-interpolation,-Inverse-Lerp,-Remap,-Slerp)
 ### 5. [Polar and Spherical coordinate systems](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Polar-and-Spherical-coordinate-systems)
-### 6. Curve
+### 6. [Curve](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Curves)
 ### 7. Matrices
 
 ## Game Physics
