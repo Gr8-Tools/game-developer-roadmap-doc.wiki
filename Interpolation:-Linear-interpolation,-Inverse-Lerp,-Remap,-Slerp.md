@@ -57,7 +57,7 @@ Interpolation techniques, such as linear interpolation, inverse LERP, remap, and
 4. Slerp (Spherical Linear Interpolation): Given two unit quaternions Q1 and Q2, write a program that takes a value t (between 0 and 1) as input and performs spherical linear interpolation between Q1 and Q2. The program should calculate the interpolated quaternion and output it.
 > 40 minutes
 
-5. Visualise each program above: write
+5. Visualise each program above
 
 #### Cube-game
 
