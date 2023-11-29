@@ -1,5 +1,5 @@
 # Rigidbody in Unity
-> Total time: 2 hours
+> Total time: 6 hours
 
 ## 1. Key definitions and formulas
 
