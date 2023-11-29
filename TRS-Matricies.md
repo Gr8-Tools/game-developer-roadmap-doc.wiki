@@ -1,5 +1,7 @@
 # TRS Matrices in Unity
 
+> Total time: 5 hours
+
 ## Key Definitions and Formulas
 
 **Translation Matrix** - A matrix that translates (moves) an object in 3D space. It has the form:
@@ -81,36 +83,24 @@ For example, to rotate 45 degrees around Y, scale by 2, and translate by (1,2,3)
 ## Videos for Further Study
 
 1. [TRS Unity matricies: part 1](https://www.youtube.com/watch?v=EgrkJkAiRh4)
-> Time: 30 minutes
-
-[3D Math Primer for Games: The Essential Math for 3D Game Development](https://www.youtube.com/watch?v=W3abMUH_P1E)
-2. [Unity - Transformations with Matrices](https://www.youtube.com/watch?v=UaJ3SWT0-s4) 
-3. [Understanding 4x4 Transformation Matrices in Unity](https://www.youtube.com/watch?v=UaJ3SWT0-s4)
-4. [Transformations in Unity with Matrices](https://www.youtube.com/watch?v=UaJ3SWT0-s4)
-5. [Matrix Transformations in Unity](https://www.youtube.com/watch?v=UaJ3SWT0-s4)
+> Time: 20 minutes
+2. [MVP. Projection. Unity matricies: part 2](https://www.youtube.com/watch?v=HZK_Ba9SYIM)
+> Time : 40 minutes
 
 ## Sources
 
-1. [Unity Documentation - Transform Component](https://docs.unity3d.com/Manual/class-Transform.html)
+1. [Unity Documentation - TRS](https://docs.unity3d.com/ScriptReference/Matrix4x4.TRS.html)
 2. [Wikipedia - Rotation Matrix](https://en.wikipedia.org/wiki/Rotation_matrix)
 3. [Wikipedia - Transformation Matrix](https://en.wikipedia.org/wiki/Transformation_matrix)
-4. [All About Matrices in Unity](https://www.raywenderlich.com/7569-all-about-matrices-in-unity)
-5. [Math for Game Developers - Transformation Matrices](http://www.cambiaresearch.com/articles/15/math-for-game-developers-transformation-matrices) 
-6. [Game Programming Patterns - Transformation Matrices](http://gameprogrammingpatterns.com/transformation-matrix.html)
-7. [3D Math Primer for Graphics and Game Development](http://www.fractalsoftworks.com/training/math/index.html)
 
 ## Practice Tasks
 
-### Easy
-1. Create a script that translates a GameObject 2 units along the x-axis.  
-2. Create a script that rotates a GameObject 45 degrees around the y-axis.
+### MathLib
 
-### Medium  
-1. Create a script that scales a GameObject by a factor of 2 along all axes.
-2. Create a script that first rotates a GameObject 30 degrees around z, then translates it (1,2,3).
+1. Create your own implementation of TRS-matrix: provide `position`, `rotation` and `scale` vectors and combine them inside one Matrix. It's supposed to create your won implementation of `Matrix4x4` to write by your hands multiplication operations. 
+> Time: 3 hours
+>
+> Compare the results with unity-defined TRS-matrix. If the results are differ the most possible case is incorrect order of multiplications.
 
-### Hard
-1. Write a function that takes translation, rotation, and scale values and returns the full transformation matrix.  
-2. Write a function that takes a transformation matrix and applies it to a GameObject's transform.
-
-I hope this overview of transformation matrices in Unity was helpful! Let me know if any part needs more explanation or if you have additional questions. Transformations are a core math concept in 3D graphics and games. Spending time understanding them will serve you well in Unity.
+2. Create your own method to apply your TRS-Matrix operations to a Vector3(D) point.
+> Time: 1 hour
