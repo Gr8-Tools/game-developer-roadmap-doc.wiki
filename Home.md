@@ -22,6 +22,6 @@
 ### 4. [Interpolation: Linear interpolation, Inverse Lerp, Remap, Slerp](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Interpolation:-Linear-interpolation,-Inverse-Lerp,-Remap,-Slerp)
 ### 5. [Polar and Spherical coordinate systems](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Polar-and-Spherical-coordinate-systems)
 ### 6. [Curve](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Curves)
-### 7. Matrices
+### 7. [Matrices](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/TRS-Matricies)
 
 ## Game Physics
