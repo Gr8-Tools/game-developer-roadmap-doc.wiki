@@ -1,5 +1,5 @@
 # "Curves: Bezier, Catmull-Rom"
-> Total time: 7 hours
+> Total time: 10 hours
 
 ## Introduction
 Curves are widely used in computer graphics and game development for object modeling and animation. The two most common types of curves are Bezier curves and cubic splines. This lesson will explain the key concepts and algorithms behind these curves.
