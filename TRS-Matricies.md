@@ -39,7 +39,7 @@ Rotation around Z axis:
 
 Where θ is the angle of rotation in radians. Rotations can be combined by multiplying the matrices.
 
-> To receive final rotation matrix you should multiply them in correct order. In case of these matrices it's `Rz * Ry * Rz`.
+> To receive final rotation matrix you should multiply them in correct order. In case of these matrices it's `Rz * Ry * Rx`.
 > WARNING: In the video from the following sources the implementation differs from current so the author used another matricies.
 
 **Scale Matrix** - A matrix that scales (changes the size of) an object in 3D space. It has the form:
