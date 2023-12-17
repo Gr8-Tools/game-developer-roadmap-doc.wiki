@@ -67,16 +67,23 @@ This section is skipped as Unity already provides built-in implementations for t
 
 ## 4. Practical Skill Improvement Tasks
 
-### Easy:
-1. Implement a Raycast that detects when the player is looking at an interactable object. Display a message on the screen when the Raycast hits the object.
-2. Create a Spherecast that, when triggered by a player's action, pushes nearby objects away from the sphere. 
+> ### Cube-game
 
-### Medium:
-1. Use a Linecast to find the shortest path between two points in a maze-like environment, avoiding obstacles along the way.
-2. Implement an OverlapSphere to create an explosion effect that damages all enemies within a certain radius. 
+### Hit targets
 
-### Difficult:
-1. Combine a Raycast, Linecast, and Spherecast to create a guided missile system that detects enemies within a cone-shaped field of view, follows them using a Linecast, and explodes upon proximity using a Spherecast.
-2. Create a complex gameplay mechanic using multiple OverlapSpheres to simulate an AI enemy's perception and trigger different states based on the presence of nearby players or objects.
+Let's change the essence of the game. Now our task will be to “hit with a shot” as many targets as possible within the allotted time.
 
-Note: The difficulty levels are subjective and can be adjusted based on the skill level of the students.
+1. Add a “sight” in the middle of the camera (first person). To do this, we use some kind of texture, which we attach to the UI element in the middle of the camera Canvas
+2. At the moment when the sight passes the target, we must “highlight” the target (any convenient effect, for example, changing the color of the target material). The target is illuminated the entire time the scope passes the target.
+3. The moment you press the left mouse button, a shot occurs. The shot causes the target to instantly die (and therefore spawn a new one).
+
+> Time: 3 hours
+
+### Traps
+
+Let's create new one type of objects: traps. Every new match started different count of traps (from 5 to 10) spawned on the field in random places (and random rotation). The task of trap - catch player and disable it's movement for a few seconds (i.e., 2 seconds). When trap is active it's looking forward SphereCasting each FixedUpdate cylce, trying to catch the Character. If SphereCast detects the player:
+
+1. It makes Character disable for moving ("freeze") for a few seconds
+2. Once the Character caught the trap locking it self to continue catching the Character till the Character leaves the zone of catching (in that way the Character will have an opportunity on "unfreezing" to leave the trap). 
+
+> Time: 5 hours
