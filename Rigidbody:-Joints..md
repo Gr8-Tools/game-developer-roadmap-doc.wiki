@@ -1,5 +1,7 @@
 # Rigidbody: Joints
 
+> Total time: 9 hours
+
 ## Key Definitions
 1. **Rigidbody**: A component that allows an object to be affected by physics forces like gravity and collisions.
 2. **Joint**: In Unity, a joint is a type of connection or constraint between two rigidbodies, allowing them to interact in specific ways.
@@ -63,6 +65,7 @@
 2. [Rigidbody in Unity: Joints](https://www.youtube.com/watch?v=C8evrkExl34)
 > Time: 1.5 hours
 3. [Unity Tutorial: Fixed, Spring, Hinge, Character & Configurable Joint explained](https://www.youtube.com/watch?v=MElbAwhMvTc)
+> Tine: 0.5 hours
 
 By following the structured material above, students will gain a comprehensive understanding of Rigidbody Joints, empowering them to utilize these tools effectively in game development.
 
@@ -71,14 +74,19 @@ By following the structured material above, students will gain a comprehensive u
 > ### Cube-game
 
 1. Change the behaviour of traps. It will continue to detect the hero by SphereCast, but we will change the catch process. When the hero is detected, it should be "chained" to the trap, reducing the distance to the trap. I suggest you use SpringJoin to imitate it. With help of SpringJoint you could provide the possibility to twitch around the trap, but only around. Break the joint after time end.
+> Time: 2 hours
 
-2. Change the behaviour of target once again. We will imitate the behaviour of "punching bag": every time you hit this bag it will twitch around a virtual center point, trying to return to it ([here](https://youtu.be/C8evrkExl34?t=2067) the example of behaviour). Hero hit the target with raycast of short distance so it should be close enough to target, to
+2. Change the behaviour of target once again. We will imitate the behaviour of "punching bag": every time you hit this bag it will twitch around a virtual center point, trying to return to it ([here](https://youtu.be/C8evrkExl34?t=2067) the example of behaviour). There is the process of hitting:
+    - Hero casts a raycast of fixed distance (not huge)
+    - If cast collides the target, it should produce the hit force at the position of hit that should be applied to target in the direction of raycast. 
+    - The module of force depends on the distance to aim: the closer the object then greater the force. 
+> Time: 2 hours
 
-3. Reconfigure the space of game. Upscale the plane (floor) at least twice and set up `wall` layer. Now touching the floor will result in a loss. 
+3. Reconfigure the space of game. Upscale the plane (floor) at least twice and set up `wall` layer. Now touching the floor will result in a loss. Above the floor there are elevations that look like islands in the ocean. These elevations must be connected by "platforms", which are a chain of objects connected by Joints. Thus, a path is formed from one end of the location to the other.
 
-//to be continued 
---- 
+The hero should be spawned at one end of this path and the target on the other one. The hero should reduce the distance to the target to hit it as there is the upper bound of hit distance. 
+> Suggest you to create some empty objects that will imitate spawn points. You can place these objects in a way, you want. Create script that will store the references to these objects and when hero should be spawned it will select one of these points (it's position) and spawn the hero at this position.
 
+But it's not so easy as it seems. On the way there are at least 3 pendulums, which have enormous kinetic energy. Such energy that when they collide with the hero, they push him off the bridge. Use HingeJoint to simulate the pendulums.
 
-2. Сделать из цели "боксерскую грушу": пинаем ее рейкастами, она всячески двигается. 10 попаданий по цели спавнить новую цель в другой точке (резетит сцену, или как сейчас происходит)
-3. Нужно сделать помост, по которому нужно пройти. Если свалиться с помоста, то проиграл (например, касание с полом сразу активирует проигрыш (применяем логику со стенами). По всей длине моста перпендикулярно движению "гуляют" тяжелые маятники, мимо которых нужно пройти. Так же в случайных точках (можно сделать набор предопределенных точек и выбирать из них случайно). Маятник может легко столкнуть тебя в пропасть. Уровень заканчивается успехом, когда тебе удалось пройти по помосту и "накидать" по цели.
+> Time: 7 hours.
