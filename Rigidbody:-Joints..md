@@ -73,6 +73,10 @@ By following the structured material above, students will gain a comprehensive u
 1. Change the behaviour of traps. It will continue to detect the hero by SphereCast, but we will change the catch process. When the hero is detected, it should be "chained" to the trap, reducing the distance to the trap. I suggest you use SpringJoin to imitate it. With help of SpringJoint you could provide the possibility to twitch around the trap, but only around. Break the joint after time end.
 
 2. Change the behaviour of target once again. We will imitate the behaviour of "punching bag": every time you hit this bag it will twitch around a virtual center point, trying to return to it ([here](https://youtu.be/C8evrkExl34?t=2067) the example of behaviour). Hero hit the target with raycast of short distance so it should be close enough to target, to
+
+3. Reconfigure the space of game. Upscale the plane (floor) at least twice and set up `wall` layer. Now touching the floor will result in a loss. 
+
+//to be continued 
 --- 
 
 
