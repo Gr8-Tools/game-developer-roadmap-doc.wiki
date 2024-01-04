@@ -1,6 +1,6 @@
 # Ragdoll: Animated Physics of Character
 
-## 1. Key Definitions
+## Key Definitions
 
 **Ragdoll** - A type of character animation that uses physics simulation to create realistic movement and collisions. Ragdolls allow characters to move and react in a life-like, floppy way after being hit or falling over. 
 
@@ -16,9 +16,9 @@
 
 **Trigger** - An event that can be used to signal a change in an object's state. Triggers are useful for initiating ragdoll physics when a character dies or falls over.
 
-## 2. Example Usage
+## Example Usage
 
-### 2A: Creating a Ragdoll Character
+### 1: Creating a Ragdoll Character
 
 1. Create a new empty GameObject to serve as the parent for the ragdoll parts. 
 
@@ -32,7 +32,7 @@
 
 6. Create a script that toggles the rigidbodies to kinematic on start for normal animation, then sets them to dynamic on trigger to activate ragdoll.
 
-### 2B: Blending Ragdoll with Animation 
+### 2: Blending Ragdoll with Animation 
 
 ```csharp
 // Script to blend ragdoll with animation
@@ -51,7 +51,7 @@ void Update() {
 }
 ```
 
-## 3. Extended Learning Topics
+## Extended Learning Topics
 - [Ragdools](https://www.youtube.com/watch?v=6t6cTC_B1yw&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=12)
 - [Total physics control character](https://www.youtube.com/watch?v=4pX7Cpu5XhQ&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=13)
 - [Free Animation asset storage + importing](https://www.youtube.com/watch?v=-FhvQDqmgmU&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=1)
