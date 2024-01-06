@@ -68,3 +68,31 @@ void Update() {
 > Time: 40 minutes
 - [Animation Layers](https://www.youtube.com/watch?v=W0eRZGS6dhQ&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=7)
 > Time: 40 minutes
+
+
+## Tasks
+
+> ## Cube-game
+> Time: 6 hours
+
+In this lesson we would like totally change the behaviour of our hero. 
+
+Now it will have some different states:
+1. Idle: when it’s standing at the same position and don’t moving
+2. Walking and Running: when it’s moving. The character should have an opportunity to change its movement speed from normal to fast and in reverse order. 
+3. Jumping: from any state above (idle/walk/run) the character should have an opportunity to jump and save its speed and direction movement.
+4. Die: when hero is damaged (in our case it’s fall on the floor or was collided with pendulums from [the previous task](https://github.com/Gr8-Tools/game-developer-roadmap-doc/wiki/Rigidbody:-Joints.)) 
+
+Now some remarks of encoding this behaviour. First of all it’s really difficult to encode the movement animations with physics and it’s redundant. So we will change the move-control from Dynamic Rigidbody ones to [Character-control](https://docs.unity3d.com/ScriptReference/CharacterController.html) or Kinematic Rigidbody (in cace of Kinematic rigidbody you will need to move the pelvis-bone). Now the movements will more accurate and easier to control. The concept of movement stays the the same: we move only forward and backward and rotate around on the left/right side. 
+In this state we can switch between idle, walk/run and jumping animations. As our hero is always ready to shoot we will add the aiming animations like in [the video above](https://youtu.be/W0eRZGS6dhQ?list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&t=524). So, our hero should always aiming while it’s staying idle, walking/running or jumping. 
+
+> You can add fire animation state if you want. 
+
+Now about dying. The hero can dye (now) in two cases:
+1. It’s fall on the floor (which now leads to the game over)
+2. It was collided with pendulums from the last lesson. 
+When one of this event is occurred we need:
+1. Enable 3rd-view camera
+2. Enable RagDoll (enable Dynamic physics for our bones). 
+
+As it’s explained in the [video](https://www.youtube.com/watch?v=e94KggaEAr4&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=10) when we use kinematic rigidbody or character controller we can only detect collisions but the don’t affects on us. So the pendulums will collide but won’t enforce us. So I suggest you the next behaviour: detect with trigger the collision state with pendulums and enable in this moment Dynamic rigidbody. The detection trigger size should be a bit bigger than real bones: in this case you can enable the Dynamic rigidbody and pendulum will collide them in Dynamic state.
