@@ -1,5 +1,7 @@
 # Ragdoll: Animated Physics of Character
 
+> Total time: 10 hours
+
 ## Key Definitions
 
 **Ragdoll** - A type of character animation that uses physics simulation to create realistic movement and collisions. Ragdolls allow characters to move and react in a life-like, floppy way after being hit or falling over. 
