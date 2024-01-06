@@ -53,10 +53,18 @@ void Update() {
 
 ## Extended Learning Topics
 - [Ragdools](https://www.youtube.com/watch?v=6t6cTC_B1yw&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=12)
+> Time: 20 minutes
 - [Total physics control character](https://www.youtube.com/watch?v=4pX7Cpu5XhQ&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=13)
+> Time: 1 hour
 - [Free Animation asset storage + importing](https://www.youtube.com/watch?v=-FhvQDqmgmU&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=1)
+> Time: 10 minutes
 - [Animation + Animator explanation](https://www.youtube.com/watch?v=vApG8aYD5aI&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=2)
+> Time: 15 minutes
 - [Animator state switching](https://www.youtube.com/watch?v=FF6kezDQZ7s&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=3)
+> Time: 30 minutes
 - [Blending trees (one dimensional)](https://www.youtube.com/watch?v=m8rGyoStfgQ&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=4)
+> Time: 20 minutes
 - [Blending trees (two dimensional)](https://www.youtube.com/watch?v=_J8RPIaO2Lc&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=5)
+> Time: 40 minutes
 - [Animation Layers](https://www.youtube.com/watch?v=W0eRZGS6dhQ&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=7)
+> Time: 40 minutes
