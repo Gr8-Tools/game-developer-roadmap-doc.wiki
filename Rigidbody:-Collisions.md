@@ -1,6 +1,6 @@
 # Rigidbody in Unity: Collisions
 
-> Total time: 2 hours
+> Total time: 3 hours
 
 ## 1. Key definitions and formulas
 
