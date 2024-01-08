@@ -1,5 +1,7 @@
 # Unity Game Development Course: Rigidbody Casts and Overlaps
 
+> Total time: 9 hours
+
 In this lesson, we will explore the Rigidbody casts and overlaps available in Unity's Physics system. We will discuss the different types of casts and overlaps, explain their use cases, and provide examples of their implementation using Unity's tools.
 
 ## 1. Key Definitions and Formulas
