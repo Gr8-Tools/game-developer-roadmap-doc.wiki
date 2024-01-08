@@ -1,5 +1,7 @@
 # Rigidbody in Unity: Collisions
 
+> Total time: 2 hours
+
 ## 1. Key definitions and formulas
 
 **Collider** - A Collider is a component that defines the shape of an object for physics interactions such as collisions or triggers. There are different types of Colliders for 2D and 3D worlds:
@@ -62,8 +64,11 @@ bool OverlapOnAxis(BoxCollider a, BoxCollider b, Vector3 axis) {
 ## 3. Video resources
 
 1. [Unity Physics: Colliders](https://www.youtube.com/watch?v=aupWypQzjV4&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=3)
+> Time: 40 minutes
 2. [Unity Physics: Physical Layers](https://www.youtube.com/watch?v=MQ5i-iMcYMI&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=4) 
+> Time: 10 minutes
 3. [Unity Physics: Collision/Trigger Detection](https://www.youtube.com/watch?v=rqoTTu7rYG0&list=PL8C4SmiVZY0wUFQrUXKQCS3BhRk2MIs8v&index=9)
+> Time: 40 minutes
 
 ## 4. Information sources
 
@@ -83,3 +88,5 @@ bool OverlapOnAxis(BoxCollider a, BoxCollider b, Vector3 axis) {
 4. Setup tag 'GameFail' for the 'wall'-objects and 'GameWin' for the 'target'.
 5. Configure colliders and triggers: trigger for `Target` and colliders for others.
 6. Triggering object with tag 'GameWin' should incrementing your score. Colliding with objects with tag 'GameFail' should end your game early.
+
+> Time: 1.5 hours
