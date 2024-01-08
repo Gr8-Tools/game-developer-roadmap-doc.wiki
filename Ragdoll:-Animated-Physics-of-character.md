@@ -1,6 +1,6 @@
 # Ragdoll: Animated Physics of Character
 
-> Total time: 10 hours
+> Total time: 11 hours
 
 ## Key Definitions
 
@@ -61,7 +61,7 @@ void Update() {
 - [Free Animation asset storage + importing](https://www.youtube.com/watch?v=-FhvQDqmgmU&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=1)
 > Time: 10 minutes
 - [Animation + Animator explanation](https://www.youtube.com/watch?v=vApG8aYD5aI&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=2)
-> Time: 15 minutes
+> Time: 20 minutes
 - [Animator state switching](https://www.youtube.com/watch?v=FF6kezDQZ7s&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=3)
 > Time: 30 minutes
 - [Blending trees (one dimensional)](https://www.youtube.com/watch?v=m8rGyoStfgQ&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&index=4)
@@ -75,7 +75,7 @@ void Update() {
 ## Tasks
 
 > ## Cube-game
-> Time: 6 hours
+> Time: 7 hours
 
 In this lesson we would like totally change the behaviour of our hero. 
 
