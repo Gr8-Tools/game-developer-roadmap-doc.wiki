@@ -1,6 +1,6 @@
 # Rigidbody: Joints
 
-> Total time: 9 hours
+> Total time: 13 hours
 
 ## Key Definitions
 1. **Rigidbody**: A component that allows an object to be affected by physics forces like gravity and collisions.
